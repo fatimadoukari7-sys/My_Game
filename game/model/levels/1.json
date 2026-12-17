@@ -1,0 +1,6 @@
+{
+  "world": "space",
+  "ammo": 20,
+  "monster_health": 3,
+  "monster_image": "images/monsters/pikachu.png"
+}

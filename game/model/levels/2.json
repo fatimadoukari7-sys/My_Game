@@ -1,0 +1,11 @@
+{
+  "world": "venus",
+  "ammo": 30,
+  "monster_health": 3,
+  "monster_speed": 2,
+  "monster_chase_speed": 4,
+  "monster_dodge_chance": 0.3,
+  "hero_lives": 5,
+  "monster_image": "images/monsters/monster_lev2.png",
+  "monster_scale": 0.25
+}

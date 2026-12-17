@@ -1,0 +1,11 @@
+{
+  "world": "mercury",
+  "ammo": 20,
+  "infinite_ammo": true,
+  "monster_health": 20,
+  "monster_fire_size": 26,
+  "monster_fire_speed": 5.5,
+  "monster_fire_interval": 1700,
+  "monster_image": "images/monsters/rock_monster.png",
+  "monster_scale": 0.1
+}

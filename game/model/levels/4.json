@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "world": "venus",
+  "behaves_like": 2,
+  "monster_image": "images/monsters/monster3.png",
+  "monster_scale": 0.25,
+  "monster_health": 8,
+  "monster_speed": 4
+}

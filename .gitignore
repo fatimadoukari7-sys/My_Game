@@ -1,4 +1,6 @@
 venv/
 __pycache__/
 *.pyc
-highest_score.txt
+*.mp4
+data/
+*.log
